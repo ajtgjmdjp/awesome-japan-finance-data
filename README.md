@@ -192,6 +192,20 @@ Japanese financial regulator providing regulatory data and RSS feeds.
 
 ## Central Bank Data
 
+### AllRatesToday
+
+Commercial API that serves the Bank of Japan and Japan Customs official yen rates as JSON, each with its rate date.
+
+| | |
+|---|---|
+| **URL** | https://allratestoday.com/central-bank-rates-api/boj/ (BOJ) / https://allratestoday.com/tax-authority-rates-api/jpcustoms/ (Japan Customs) |
+| **Data** | BOJ USD/JPY central and 17:00 JST spot rates (daily, from 1998), Japan Customs weekly rates for customs valuation (from 2008) |
+| **Coverage** | BOJ: USD. Japan Customs: 85 currencies against JPY |
+| **Auth** | None for the latest BOJ table; API key (free registration) for Japan Customs |
+| **Pricing** | Free plan (latest tables) / paid plans for history and commercial use, see [pricing](https://allratestoday.com/pricing/) |
+| **Format** | REST API (JSON), CSV, XLSX |
+| **Terms** | Free plan is for non-commercial use. Public pages showing keyless rates need a credit link. See [terms](https://allratestoday.com/terms/). |
+
 ### Bank of Japan (BOJ) Statistical Data
 
 Time-series statistics from Japan's central bank, available as flat file downloads.
