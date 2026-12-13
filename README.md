@@ -67,6 +67,24 @@ Structured financial data platform built on EDINET filings. Provides analysis-re
 
 **API Reference:** https://edinetdb.jp/docs/api
 
+### Equibles
+
+Commercial financial data API and remote MCP server whose Japan coverage is built on EDINET filings, alongside US and other markets.
+
+| | |
+|---|---|
+| **URL** | https://equibles.com |
+| **Data** | Financial statements from annual and semiannual securities reports, revenue by segment, large shareholding reports; statement figures carry their EDINET document ID |
+| **Coverage** | ~3,700 Tokyo-listed companies (`XTKS:4662` style symbols), about the last 5 fiscal years of reports |
+| **Auth** | API key or OAuth 2.0 (free registration) |
+| **Format** | REST API (JSON), MCP (Model Context Protocol) |
+| **Rate Limit** | Free: 100/day, counted across REST and MCP; higher on [paid plans](https://equibles.com/pricing) |
+| **Terms** | Personal research on every plan; showing data to others needs a paid plan. See [licensing](https://equibles.com/docs/licensing). |
+
+**MCP Server:** [Setup guide](https://equibles.com/docs/mcp)
+
+**API Reference:** https://equibles.com/docs/api
+
 ### TDNET (Timely Disclosure Network)
 
 Real-time corporate disclosure system for listed companies on Japanese exchanges.
