@@ -67,6 +67,24 @@ EDINETの有価証券報告書データを構造化し、分析用のAPI/MCPで�
 
 **APIリファレンス:** https://edinetdb.jp/docs/api
 
+### Equibles
+
+商用の金融データAPI・リモートMCPサーバー。日本企業のデータはEDINET提出書類に基づき、米国など他市場も収録。
+
+| | |
+|---|---|
+| **URL** | https://equibles.com |
+| **データ** | 有価証券報告書・半期報告書の財務諸表、セグメント別売上高、大量保有報告書。財務諸表の数値にEDINETの書類管理番号を付記 |
+| **カバレッジ** | 東証上場企業約3,700社（`XTKS:4662`形式のシンボル）、直近約5事業年度分の報告書 |
+| **認証** | APIキーまたはOAuth 2.0（無料登録） |
+| **形式** | REST API（JSON）、MCP（Model Context Protocol） |
+| **レート制限** | Free: 100回/日（REST・MCP合算）。[有料プラン](https://equibles.com/pricing)で拡大 |
+| **利用条件** | 個人の調査目的は全プランで可。第三者への表示は有料プランが必要。[ライセンス](https://equibles.com/docs/licensing)を参照 |
+
+**MCPサーバー:** [セットアップガイド](https://equibles.com/docs/mcp)
+
+**APIリファレンス:** https://equibles.com/docs/api
+
 ### TDNET（適時開示情報伝達システム）
 
 日本の取引所上場企業のリアルタイム企業開示システム。
