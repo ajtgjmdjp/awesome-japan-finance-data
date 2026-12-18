@@ -260,7 +260,6 @@ Macro and central-bank API with dedicated Japan coverage (JPY macro announcement
 
 ## AI Agents
 
-
 Autonomous AI agents for Japanese financial research. These go beyond simple API wrappers — they plan, fetch data from multiple sources, validate, and produce structured analysis reports.
 
 - [dexter-jp](https://github.com/edinetdb/dexter-jp) - Autonomous financial research agent for Japanese stocks. Uses EDINET DB + J-Quants. Supports multiple LLMs (OpenAI, Anthropic, Google, Ollama). Built-in DCF valuation, company screening (100+ metrics), and securities report reading. ![Stars](https://img.shields.io/github/stars/edinetdb/dexter-jp)
