@@ -67,6 +67,22 @@ Structured financial data platform built on EDINET filings. Provides analysis-re
 
 **API Reference:** https://edinetdb.jp/docs/api
 
+### Japan Ownership Ledger
+
+English-language pages and a CSV built from the large shareholding reports (大量保有報告書, the "5% rule" filings) on EDINET.
+
+| | |
+|---|---|
+| **URL** | https://tera8643.github.io/japan-stake-watch/ |
+| **Data** | Large shareholding reports and change reports: issuer, filer, holding ratio, previous ratio, stated purpose, important-proposals flag; tender offer filings |
+| **Coverage** | 32,000+ filings since December 2024, updated every weekday; a page per company and per filer |
+| **Auth** | None |
+| **Pricing** | Free |
+| **Format** | [CSV](https://tera8643.github.io/japan-stake-watch/downloads.html), HTML, RSS |
+| **Terms** | Source data: EDINET under PDL1.0, translated and edited. Attribution to Japan Ownership Ledger and EDINET requested. |
+
+**Source code:** [japan-stake-watch](https://github.com/tera8643/japan-stake-watch) - Python pipeline that reads the EDINET API and builds the site.
+
 ### TDNET (Timely Disclosure Network)
 
 Real-time corporate disclosure system for listed companies on Japanese exchanges.
