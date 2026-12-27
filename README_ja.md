@@ -67,6 +67,22 @@ EDINETの有価証券報告書データを構造化し、分析用のAPI/MCPで�
 
 **APIリファレンス:** https://edinetdb.jp/docs/api
 
+### Japan Ownership Ledger
+
+EDINETの大量保有報告書・変更報告書を英語で読めるようにしたサイトとCSV。
+
+| | |
+|---|---|
+| **URL** | https://tera8643.github.io/japan-stake-watch/ |
+| **データ** | 大量保有報告書・変更報告書（発行者、提出者、保有割合、前回割合、保有目的、重要提案行為等の有無）、公開買付関連書類 |
+| **カバレッジ** | 2024年12月以降の32,000件以上、平日毎日更新。会社別・提出者別ページあり |
+| **認証** | なし |
+| **料金** | 無料 |
+| **形式** | [CSV](https://tera8643.github.io/japan-stake-watch/downloads.html)、HTML、RSS |
+| **利用規約** | 元データはEDINET（PDL1.0）を翻訳・加工したもの。Japan Ownership Ledger と EDINET の出典表記を依頼 |
+
+**ソースコード:** [japan-stake-watch](https://github.com/tera8643/japan-stake-watch) - EDINET APIを読み取りサイトを生成するPythonコード。
+
 ### TDNET（適時開示情報伝達システム）
 
 日本の取引所上場企業のリアルタイム企業開示システム。
